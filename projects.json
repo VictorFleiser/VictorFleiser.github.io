@@ -9,7 +9,7 @@
 	},
 	{
 		"title": "ECOTOPIA Simulation",
-		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nA Multi-agent project using the [GAMA](https://gama-platform.org/) platform.\nThe project evaluates the realism of the utopian society from the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles on the country of France.\n The project is done in teams of 11 using the agile method.\nI worked mainly on the modelisation of transports.\nDone from Nov 2025 to Feb 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course",
+		"description": "A Multi-agent project using the [GAMA](https://gama-platform.org/) platform.\nThe project evaluates the realism of the utopian society from the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles on the country of France.\n The project is done in teams of 11 using the agile method.\nI worked mainly on the modelisation of transports.\nDone from Nov 2025 to Feb 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course",
 		"image": "assets/projects/ecotopia.png",
 		"link": "https://github.com/VictorFleiser?tab=repositories",
 		"tags": ["Multi-agent", "Gama"],
