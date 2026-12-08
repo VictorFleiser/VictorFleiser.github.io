@@ -1,11 +1,19 @@
 [
 	{
+		"title": "Évaluation du couplage de la simulation multi-agent et d'algorithmes d'optimisation pour la simulation des transports",
+		"description": "Stage de fin d'études (6 mois) éfectué à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne\n Sujet : Déploiement et comparaison d'algorithmes d'optimisation ([Bayesian Optimisation](https://botorch.org/), [RBFOpt](https://github.com/coin-or/rbfopt), [Hyperband / BO-Hyperband](https://github.com/automl/smac3), [CMA-ES](https://github.com/CMA-ES/pycma), et [SPSA](https://github.com/SimpleArt/spsa)) pour accélérer la calibration d'une simulation multi-agent de transport multimodal. Le stage a également consisté à une recherche bibliographique sur les plateformes de simulation multi-agent pour le transport, les problèmes généralement rencontrés dans ce domaine dans la littérature, ainsi que les algorithmes d'optimisation généralement utilisés dans ce domaine ainsi que hors de ce domaine qui pourraient être testés pour le transport multimodal. Le stage a été effectué sous la supervision de [Ahlem Baccouche](ahlem.baccouche@ihec.ucar.tn) et [Flavien Balbo](https://www.emse.fr/~flavien.balbo/) à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne.\nLe stage a été effectué du 16 mars 2026 au 31 août 2026.",
+		"image": "assets/projects/Stage_territoire.png",
+		"link": "TODO : downloads the pdf",
+		"tags": ["Multi-agent", "Optimisation", "Territoire"],
+		"date": "2026"
+	},
+	{
 		"title": "ECOTOPIA Simulation",
 		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nA Multi-agent project using the [GAMA](https://gama-platform.org/) platform.\nThe project evaluates the realism of the utopian society from the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles on the country of France.\n The project is done in teams of 11 using the agile method.\nI worked mainly on the modelisation of transports.\nDone from Nov 2025 to Feb 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course",
 		"image": "assets/projects/ecotopia.png",
 		"link": "https://github.com/VictorFleiser?tab=repositories",
 		"tags": ["Multi-agent", "Gama"],
-		"date": "2025"
+		"date": "2025-2026"
 	},
 	{
 		"title": "Multi agents Coordination project for exploration and collective tasks",
