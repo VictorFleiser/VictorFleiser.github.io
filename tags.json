@@ -14,6 +14,7 @@
 	{ "name": "React", "category": "Platform", "logo": "assets/logos/react.png" },
 	{ "name": "AndroidStudio", "category": "Platform", "logo": "assets/logos/android_studio.png" },
 	{ "name": "Territoire", "category": "Platform", "logo": "assets/logos/territoire.png" },
+	{ "name": "Godot", "category": "Platform", "logo": "assets/logos/godot.png" },
 
 	{ "name": "Multi-agent", "category": "Subject", "logo": "assets/logos/multi_agent.png" },
 	{ "name": "Computer Vision", "category": "Subject", "logo": "assets/logos/vision.jpg" },
