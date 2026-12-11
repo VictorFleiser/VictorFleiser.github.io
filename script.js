@@ -99,6 +99,11 @@ function renderProjects() {
     text
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank">$1</a>')
       .replace(/\n/g, '<br>');
+  const projectLinkFields = [
+    { field: 'link', label: 'View Repo' },
+    { field: 'report', label: 'View project report' },
+    { field: 'slides', label: 'View presentation slides' }
+  ];
 
   const activeTags = Array.from(state.selected);
   const filtered = !activeTags.length
@@ -112,6 +117,12 @@ function renderProjects() {
         return tag ? `<img src="${tag.logo}" alt="${name}" title="${name}">` : '';
       }).join('');
 
+    const projectLinks = projectLinkFields
+      .filter(({ field }) => typeof p[field] === 'string' && p[field].trim())
+      .map(({ field, label }) => `
+        <a class="project-link" href="${p[field]}" target="_blank" rel="noopener noreferrer">${label}</a>`
+      ).join('');
+
     return `
       <div class="project">
         <img src="${p.image}" alt="${p.title}">
@@ -122,14 +133,13 @@ function renderProjects() {
         <div class="overlay">
           <h2>${p.title}</h2>
           <p>${parseMarkdownBasics(p.description)}</p>
-          <a href="${p.link}" target="_blank">View Repo</a>
+          ${projectLinks ? `<div class="project-links">${projectLinks}</div>` : ''}
         </div>
       </div>`;
   }).join('');
 }
 
 loadData();
-
 
 
 

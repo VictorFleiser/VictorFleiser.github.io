@@ -3,15 +3,18 @@
 		"title": "Évaluation du couplage de la simulation multi-agent et d'algorithmes d'optimisation pour la simulation des transports",
 		"description": "Stage de fin d'études (6 mois) éfectué à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne\n Sujet : Déploiement et comparaison d'algorithmes d'optimisation ([Bayesian Optimisation](https://botorch.org/), [RBFOpt](https://github.com/coin-or/rbfopt), [Hyperband / BO-Hyperband](https://github.com/automl/smac3), [CMA-ES](https://github.com/CMA-ES/pycma), et [SPSA](https://github.com/SimpleArt/spsa)) pour accélérer la calibration d'une simulation multi-agent de transport multimodal. Le stage a également consisté à une recherche bibliographique sur les plateformes de simulation multi-agent pour le transport, les problèmes généralement rencontrés dans ce domaine dans la littérature, ainsi que les algorithmes d'optimisation généralement utilisés dans ce domaine ainsi que hors de ce domaine qui pourraient être testés pour le transport multimodal. Le stage a été effectué sous la supervision de [Ahlem Baccouche](ahlem.baccouche@ihec.ucar.tn) et [Flavien Balbo](https://www.emse.fr/~flavien.balbo/) à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne.\nLe stage a été effectué du 16 mars 2026 au 31 août 2026.",
 		"image": "assets/projects/Stage_territoire.png",
-		"link": "TODO : downloads the pdf",
+		"report": "https://drive.google.com/file/d/1voC3AIg5NgSVVwoJ_nujj8ZpZkzN27A0/view?usp=sharing",
+		"slides": "https://drive.google.com/file/d/1EiPMcCqMpvju4jUVY5rBmt2EFCxHRmdm/view?usp=sharing",
 		"tags": ["Multi-agent", "Optimisation", "Territoire"],
 		"date": "2026"
 	},
 	{
 		"title": "ECOTOPIA Simulation",
-		"description": "A Multi-agent project using the [GAMA](https://gama-platform.org/) platform.\nThe project evaluates the realism of the utopian society from the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles on the country of France.\n The project is done in teams of 11 using the agile method.\nI worked mainly on the modelisation of transports.\nDone from Nov 2025 to Feb 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course",
+		"description": "A Multi-agent project using the [GAMA](https://gama-platform.org/) platform.\nThe project evaluates the realism of the utopian society from the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles on the country of France.\n The project was done in teams of 11 using the agile method.\nI was responsible for the modelisation of transports, I simulated the transports of the population at 2 levels (micro and macro), and analyzed the viability of the model.\nDone from Nov 2025 to Feb 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course",
 		"image": "assets/projects/ecotopia.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"link": "https://github.com/VictorFleiser/Ecotopia-Simulation",
+		"slides": "https://docs.google.com/presentation/d/14KkgTb75U-J1mozWreH30yVBAuWdcALG3xg5ZL2ZCMo/edit?usp=sharing",
+		"report": "https://drive.google.com/file/d/1D2f7RBZg7vkt90hOgQzAefEBMqd6y_kz/view?usp=sharing",
 		"tags": ["Multi-agent", "Gama"],
 		"date": "2025-2026"
 	},
@@ -19,57 +22,64 @@
 		"title": "Multi agents Coordination project for exploration and collective tasks",
 		"description": "A Multi-agent coordination project using the [JADE](https://jade.tilab.com/) / [DEDALE](https://dedale.gitlab.io/) framework.\nThe project involves implementing solutions for :\n - distributed exploration and mapping of an unknown environment\n - achieving tasks requiring collaboration between multiple agents\n - handling efficiently deadlocks\n - dealing with adversarial agents that can block paths and move objectives\nDone from Jan 2025 to May 2025 as part of the [FoSyMa](https://androide.lip6.fr/node/21) course",
 		"image": "assets/projects/fosyma.png",
+		"report": "https://drive.google.com/file/d/1IBPqjPRgz6JFj6wf7lm7STzKz6tMpaLa/view?usp=sharing",
+		"slides": "https://drive.google.com/file/d/1slnuEPjrhf9iFxU6WMnDu9M_BQA3TRXy/view?usp=sharing",
 		"link": "https://github.com/VictorFleiser/Projet-Multi-Agent-Jade---Dedale-FoSyMa-",
 		"tags": ["Multi-agent", "Jade", "Java"],
-		"date": "2024"
+		"date": "2025"
 	},
 	{
 		"title": "Satellite Coordination Simulation",
-		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nMulti-agent project based on a [variant of the EOSCP](https://arxiv.org/abs/2106.03548) problem.\nThe project involves scheduling observations on multiple satellites, where each user request has a selection of possible observation windows, some users have exclusive time windows in which they control the satellite's actions.\nDone from Nov 2025 to Feb 2026 as part of the [COCOMA](https://androide.lip6.fr/node/15) course",
+		"description": "Multi-agent project based on a [variant of the EOSCP](https://arxiv.org/abs/2106.03548) problem.\nThe project involves scheduling observations on multiple satellites, where each user request has a selection of possible observation windows, some users have exclusive time windows in which they control the satellite's actions.\nDone from Nov 2025 to Feb 2026 as part of the [COCOMA](https://androide.lip6.fr/node/15) course",
 		"image": "assets/projects/Cocoma1.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"link": "https://github.com/VictorFleiser/Satellite-Coordination-Simulation/tree/main",
+		"report": "https://github.com/VictorFleiser/Satellite-Coordination-Simulation/blob/main/main.ipynb",
 		"tags": ["Multi-agent", "Python"],
-		"date": "2025"
+		"date": "2025-2026"
 	},
 	{
 		"title": "Traveling Thief Problem (TTP)",
-		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nCreation and comparison of algorithms to solve the [Traveling Thief Problem (TTP)](https://www.researchgate.net/publication/260249991_The_travelling_thief_problem_The_first_step_in_the_transition_from_theoretical_problems_to_realistic_problems), as well as the Cumulative TSP with knapsack constraint (KCTSP).\nDone from Nov 2025 to Feb 2026 as part of the [MAOA](https://androide.lip6.fr/node/27) course",
+		"description": "Creation and comparison of algorithms to solve the [Traveling Thief Problem (TTP)](https://www.researchgate.net/publication/260249991_The_travelling_thief_problem_The_first_step_in_the_transition_from_theoretical_problems_to_realistic_problems), as well as the Cumulative TSP with knapsack constraint (KCTSP).\nDone from Nov 2025 to Feb 2026 as part of the [MAOA](https://androide.lip6.fr/node/27) course",
 		"image": "assets/projects/maoa.png",
-		"link": "https://gitlab.com/ecotopia/world-a-2025",
-		"tags": ["Python"],
-		"date": "2025"
+		"link": "https://github.com/VictorFleiser/MAOA-Traveling-Thief-Problem",
+		"report": "https://drive.google.com/file/d/1vv92Qzz3enwNwcqOXIMQ1xdRRXc8SJU6/view?usp=sharing",
+		"tags": ["Python", "Optimisation"],
+		"date": "2025-2026"
 	},
 	{
 		"title": "Active Perception with VLM",
 		"description": "A project on active perception using vision-language models (VLMs) to improve perception and classification tasks in robotics.\nDone at the Institute of Intelligent Systems and Robotics ([ISIR](https://www.isir.upmc.fr/)).\nDone from Jan 2025 to May 2025 as part of the [Projet AI2D](https://androide.lip6.fr/node/718) course : [Project description](https://ai2d.hosted.lip6.fr/node/742)",
 		"image": "assets/projects/pand.png",
 		"link": "https://github.com/EGarrabe/Perception-active/tree/main",
+		"report": "https://drive.google.com/file/d/1w7izBW4re4tCAkqin4iD-KxjaRMasX-z/view?usp=sharing",
 		"tags": ["Robotics", "Ollama", "Computer Vision", "Python"],
-		"date": "2024"
+		"date": "2025"
 	},
 	{
 		"title": "AI Robots simulation",
-		"description": "TODO : description of the project",
+		"description": "A project competition on multi-agent robotics simulation using python, the goal of the project is to implement a multi-agent system to control a team of robots seeking to color the most area of a map in a limited time against an adversarial team of robots.\nWe developed and combined 2 strategies, one based on behavior trees and one based on genetic evolution to find the best values to use for the [braitenberg vehicles](https://en.wikipedia.org/wiki/Braitenberg_vehicle) parameters.\nWe got 2nd place in the competition out of 17 teams.\nDone from Jan 2024 to Feb 2024 as part of the [IA et Jeux (UL3IN025)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
 		"image": "assets/projects/AIRobots_tp.png",
 		"link": "https://github.com/VictorFleiser/SU-LU3IN025-robots",
-		"tags": ["Python", "Multi-agent"],
+		"tags": ["Python", "Multi-agent", "Robotics", "Optimisation"],
 		"date": "2024"
 	},
 	{
 		"title": "ARMageddon",
-		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nA serious game to learn the Semaphore alphabet (hand positions) using the webcam, the gameplay is based on the game 'Alphattack' where the player has to defend against incoming missiles by correctly signaling the letters using the Semaphore alphabet.\nThe focus of the course is on the adaptation of the game to the way the player plays (we use Bayesian Knowledge Tracing to model the player's knowledge of the alphabet and adapt the game accordingly).\nDone from Nov 2025 to Feb 2026 as part of the [AI-Adapt](https://androide.lip6.fr/node/12) course",
+		"description": "A serious game to learn the Semaphore alphabet (based on hand positions) using the webcam, the gameplay is based on the game '[Alphattack](https://flashgaming.fandom.com/wiki/Alphattack?__cf_chl_rt_tk=ClMiFK9Fzi9kxeLWSK9abH_8q7p-AXkRv6PO7kilEWcU8US6haPE56PcG8q2XFd7H2yxcm6U4EVbEFLcVjYAFlMde2xjvWUitBi9hsWuHoeplQalw2MtNg7uucLNobvhbeXfcsvyRTvreM3hHkf241a5mFq4ZbwAv8QYuRMbx1ogOCUIWSPvblE)' where the player has to defend against incoming missiles by correctly signaling the letters using the Semaphore alphabet.\nThe focus of the course is on the adaptation of the game to the way the player plays, we used Bayesian Knowledge Tracing ([BKT](https://en.wikipedia.org/wiki/Bayesian_knowledge_tracing)) to model the player's knowledge of the alphabet and adapt the game accordingly, for instance by adjusting the difficulty, and speed of the hints based on the estimated knowledge of the player for each letter; or detecting when is the right time to introduce new letters.\nDone from Nov 2025 to Feb 2026 as part of the [AI-Adapt](https://androide.lip6.fr/node/12) course",
 		"image": "assets/projects/armageddon.png",
+		"slides": "https://drive.google.com/file/d/1Ya-XYGVsfZSdTBRbLnhWQv8BDVE6S4HJ/view?usp=sharing",
+		"report": "https://drive.google.com/file/d/1ZXHM6y9MtVI8kPRYN7ZHggYzrceVXm-4/view?usp=sharing",
 		"link": "https://github.com/VictorFleiser/ARMagedon",
 		"tags": ["Python", "Computer Vision"],
-		"date": "2025"
+		"date": "2025-2026"
 	},
 	{
 		"title": "AI detection chrome extension",
-		"description": "THIS PROJECT IS STILL IN PROGRESS\n\nA Chrome extension that runs a local LLM (via Ollama) to detect whether a given text is likely AI generated or Human along a screenshot of the context.\nThe focus of the course this project is for is to explore the Human-AI interaction.\nDone from Nov 2025 to Feb 2026 as part of the [HAII](https://androide.lip6.fr/node/26) course",
+		"description": "A Chrome extension that runs a local LLM (via Ollama) to detect whether a given text is likely AI generated or Human along a screenshot of the context.\nThe focus of the course during this project is to explore the Human-AI interaction. In particular, investigating how the user interacts with the AI, putting effective safeguards in place, and measuring the impact of the tool on the user's behavior.\nDone from Nov 2025 to Feb 2026 as part of the [HAII](https://androide.lip6.fr/node/26) course",
 		"image": "assets/projects/haii.png",
 		"link": "https://github.com/VictorFleiser/AI-Detection-Extension",
 		"tags": ["HTML/CSS/JavaScript", "Ollama"],
-		"date": "2025"
+		"date": "2025-2026"
 	},
 	{
 		"title": "Mobile App : Skyjo Tracker",
@@ -81,15 +91,16 @@
 	},
 	{
 		"title": "Reddit-like website in React",
-		"description": "TODO : description of the project",
+		"description": "A project to develop a Reddit-like website using React for the front-end and mongoDB for the back-end.\nThe project includes features such as : user authentication and authorization, creating and managing posts and comments in comment chains, searching for posts and comments, and more.\nA detailed video report was done, in particular focusing on the APIs and architecture used. Done from Jan 2024 to Feb 2024 as part of the [Technologie du Web (UL3IN017)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
 		"image": "assets/projects/notreddit.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"link": "https://github.com/VictorFleiser/NotReddit-Website/tree/main",
+		"report": "https://drive.google.com/file/d/1moHRxSOsKDzIT0m-faTGimHL_BaLUSPW/view?usp=sharing",
 		"tags": ["HTML/CSS/JavaScript", "React"],
 		"date": "2024"
 	},
 	{
 		"title": "Wordle in Haskell",
-		"description": "TODO : description of the project",
+		"description": "A project to develop the popular game [Wordle](https://www.nytimes.com/games/wordle/index.html) in Haskell, with a command line interface.\nDone in April 2024 as part of the [Programmation comparée (UL3IN032)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
 		"image": "assets/projects/wordle.png",
 		"link": "https://github.com/VictorFleiser/Wordle-in-Haskell",
 		"tags": ["Haskell"],
@@ -97,39 +108,41 @@
 	},
 	{
 		"title": "WhaleWhisper",
-		"description": "TODO : description of the project",
+		"description": "A project to develop a system for processing and analyzing whale vocalizations using MATLAB.\nDone in 2023 as part of the [Traitement du Signal (I6-TTS)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
 		"image": "assets/projects/whaleWisper.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"report": "https://drive.google.com/file/d/1DPTekW7c3HORoxw6_QW-1oZOySM51Lp5/view?usp=sharing",
+		"link": "https://github.com/VictorFleiser/WhaleWhisper",
 		"tags": ["Matlab"],
 		"date": "2023"
 	},
 	{
 		"title": "microprocessor in VHDL",
-		"description": "TODO : description of the project",
-		"image": "assets/projects/placeholder1024.png",
+		"description": "A project to create a microprocessor in VHDL, then deploy it on a FPGA board. Done in 2023 as part of the [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
+		"image": "assets/projects/vhdl_microprocesseur.png",
+		"report": "https://drive.google.com/file/d/1b0S1OaM95ASoyeeHSDWZgyNnttOiRKsi/view?usp=sharing",
 		"link": "https://github.com/VictorFleiser/VHDL-Processeur",
 		"tags": ["VHDL", "Robotics"],
 		"date": "2023"
 	},
 	{
 		"title": "Labyrinth (Ravensburger board game) competition in C",
-		"description": "TODO : description of the project",
+		"description": "A project to learn C, in the context of a competition to create an AI player for the [Labyrinth](https://boardgamegeek.com/boardgame/1219/labyrinth) board game, my implementation won 1st place in the tournament. Done in 2022 as part of the [Informatique 1 : Langage C (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
 		"image": "assets/projects/labyrinth.jpg",
 		"link": "https://github.com/VictorFleiser/Labyrinth_info_S5_2022",
 		"tags": ["C"],
-		"date": "2022"
+		"date": "2022-2023"
 	},
 	{
 		"title": "Nine men's morris in Assembly",
-		"description": "TODO : description of the project",
-		"image": "assets/projects/placeholder1024.png",
+		"description": "A project to create the [Nine men's morris](https://en.wikipedia.org/wiki/Nine_men%27s_morris) board game in Assembly, with a graphical interface using the VGA graphics mode. Done in 2022 as part of the [Informatique 1 : Langage Assembleur (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
+		"image": "assets/projects/9_men_morris.png",
 		"link": "https://github.com/VictorFleiser/Moulin",
 		"tags": ["Assembly"],
 		"date": "2022"
 	},
 	{
 		"title": "Calculator in VHDL",
-		"description": "TODO : description of the project",
+		"description": "A project to create a calculator in VHDL, then deploy it on a FPGA board. Done in 2022 as part of the [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
 		"image": "assets/projects/calculator.png",
 		"link": "https://github.com/VictorFleiser/CalculatriceVHDL",
 		"tags": ["VHDL", "Robotics"],
@@ -137,7 +150,7 @@
 	},
 	{
 		"title": "Eaubonne-Roumanie Association Website",
-		"description": "TODO : description of the project",
+		"description": "Internship project to create a website for the Eaubonne-Roumanie association, I learned autonomously how to use HTML/CSS/JavaScript to create and maintain a website presenting the association's activities and events. Done from Jun 2021 to Aug 2021.",
 		"image": "assets/projects/eaubonne_roumanie_website.png",
 		"link": "https://github.com/VictorFleiser/eaubonne-roumanie.github.io",
 		"tags": ["HTML/CSS/JavaScript"],
@@ -145,7 +158,7 @@
 	},
 	{
 		"title": "Nonograms Solver",
-		"description": "TODO : description of the project",
+		"description": "TODO : A project to create a solver for Nonograms, a type of logic puzzle. Done in 2024 as part of the [TODO (UL3IN033)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
 		"image": "assets/projects/Nonograms.png",
 		"link": "https://github.com/VictorFleiser?tab=repositories",
 		"tags": ["Python"],
@@ -153,17 +166,15 @@
 	},
 	{
 		"title": "Position estimation using ArUco tags",
-		"description": "Participation at the Robotech association in Polytech Sorbonne for attempting the French Robotic Cup",
-		"image": "assets/projects/placeholder1024.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"description": "Participation at the Robotech association in Polytech Sorbonne for attempting the French Robotic Cup, I was responsible for the perception to estimate the position of the robot using ArUco tags and OpenCV. Done in 2022 as part of the [Robotech](https://www.polytech.sorbonne-universite.fr/vie-associative/robotech) association.",
+		"image": "assets/projects/arucoimage.jpg",
 		"tags": ["Python", "Computer Vision"],
 		"date": "2022"
 	},
 	{
 		"title": "Line follower robot",
-		"description": "TODO : description of the project",
+		"description": "A project to create a robot that follows a line using leds and photoresistors, the robot is controlled by a microcontroller programmed in C. Done in 2023 as part of the [Projet Court (I5-EPC)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
 		"image": "assets/projects/line_following_robot.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
 		"tags": ["Robotics", "C"],
 		"date": "2023"
 	}

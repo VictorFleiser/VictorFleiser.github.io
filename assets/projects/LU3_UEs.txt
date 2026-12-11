@@ -1,0 +1,37 @@
+https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique
+
+Semestre 5
+
+    UL3IN010, Introduction aux systèmes d'exploitation
+    UL3IN033, Réseaux
+    UL3LVAN1, Anglais
+    UL3INOI1, OIP
+    2 UE au choix parmi :
+        UL3IN002, Programmation objet II
+        UL3IN005, Statistiques et informatique
+        UL3IN009, Systèmes de Gestion de Bases de Données
+        UL3IN019, Programmation fonctionnelle
+        UL3IN021, Modèles optimisation continue
+
+Semestre 6
+
+    UL3IN003, Algorithmique II
+    4 UE au choix parmi :
+        UL3IN012, Génie logiciel
+        UL3IN017, Technologie du Web               
+        UL3IN018, Compilation
+        UL3IN024, Cryptologie
+        UL3IN025, IA et Jeux
+        UL3IN026, Sciences des données
+        UL3IN027, Économie industrielle
+        UL3IN030, Calculabilité
+        UL3IN031, Architecture II
+        UL3IN032, Programmation comparée
+        UL3IN034, IA et RO
+        UL3IN400, projet recherche
+        UL3IN402, Projet Bio/info
+        UL3IN403, projet OPSCI
+        UL3IN404, programmation compétitive 
+        UL3IN405 introduction à la sécurité informatique
+        UL3IN011 Représentation et méthodes numériques
+        UL3IN001 Programmation concurrente 

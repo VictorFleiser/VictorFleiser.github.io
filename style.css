@@ -54,6 +54,26 @@ header, footer {
   opacity: 1;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+}
+
+.project-link {
+  padding: .5rem .75rem;
+  border: 1px solid white;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+}
+
+.project-link:hover {
+  background: white;
+  color: black;
+}
+
 
 
 
