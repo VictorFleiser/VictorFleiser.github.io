@@ -32,7 +32,7 @@ const SITE_TRANSLATIONS = {
   fr: {
     'nav.label': 'Navigation principale',
     'nav.home': 'Accueil',
-    'nav.about': 'À propos',
+    'nav.about': 'À propos de moi',
     'nav.experiences': 'Expériences',
     'nav.projects': 'Projets',
     'language.label': 'Langue',
