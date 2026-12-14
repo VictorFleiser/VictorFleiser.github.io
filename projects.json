@@ -158,9 +158,9 @@
 	},
 	{
 		"title": "Nonograms Solver",
-		"description": "TODO : A project to create a solver for Nonograms, a type of logic puzzle. Done in 2024 as part of the [TODO (UL3IN033)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
+		"description": "A project to create a solver for Nonograms, a type of logic puzzle. Done in 2024 as part of the [Algorithmique II (UL3IN003)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
 		"image": "assets/projects/Nonograms.png",
-		"link": "https://github.com/VictorFleiser?tab=repositories",
+		"report": "https://drive.google.com/drive/folders/1JsOgfnQ1g6QmqgtixMG3l4FQODSrCWrZ?usp=sharing",
 		"tags": ["Python"],
 		"date": "2024"
 	},

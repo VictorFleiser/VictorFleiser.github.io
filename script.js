@@ -10,6 +10,8 @@ const state = {
   expanded: new Set() // keeps track of which filter columns are expanded
 };
 
+const ENABLE_FILTER_TAG_EXPANSION = false;
+
 const container = document.querySelector('.projects-grid');
 const filtersContainer = document.querySelector('#filters');
 
@@ -32,28 +34,29 @@ function buildFilters() {
     groups[tag.category].push(tag);
   }
 
-  filtersContainer.innerHTML = Object.entries(groups)
-    .map(([cat, tags]) => renderFilterColumn(cat, tags))
-    .join('');
-
-  filtersContainer.addEventListener('change', onFilterChange);
-  filtersContainer.addEventListener('click', onToggleExpand);
+  filtersContainer.innerHTML = `
+    <h2 class="filters-title">Filter projects</h2>
+    <div class="filter-groups">
+      ${Object.entries(groups)
+        .map(([cat, tags]) => renderFilterColumn(cat, tags))
+        .join('')}
+    </div>`;
 }
 
 function renderFilterColumn(category, tags) {
-  const limited = tags.slice(0, 3);
-  const hidden = tags.slice(3);
   const expanded = state.expanded.has(category);
 
-  const visibleTags = expanded ? tags : limited;
-  const hasMore = tags.length > 3;
+  const visibleTags = ENABLE_FILTER_TAG_EXPANSION && !expanded
+    ? tags.slice(0, 3)
+    : tags;
+  const hasMore = ENABLE_FILTER_TAG_EXPANSION && tags.length > 3;
 
   const options = visibleTags
     .map(
       t => `
       <label class="filter-option">
         <input type="checkbox" value="${t.name}">
-        <img src="${t.logo}" alt="${t.name}">
+        <img src="${t.logo}" alt="">
         <span>${t.name}</span>
       </label>`
     ).join('');
@@ -73,13 +76,13 @@ function renderFilterColumn(category, tags) {
 }
 
 function onToggleExpand(e) {
+  if (!ENABLE_FILTER_TAG_EXPANSION) return;
   const btn = e.target.closest('.toggle-btn');
   if (!btn) return;
   const cat = btn.dataset.category;
   if (state.expanded.has(cat)) state.expanded.delete(cat);
   else state.expanded.add(cat);
   buildFilters();
-  // restore checked states
   for (const name of state.selected) {
     const input = filtersContainer.querySelector(`input[value="${name}"]`);
     if (input) input.checked = true;
@@ -114,7 +117,9 @@ function renderProjects() {
     const tagLogos = p.tags
       .map(name => {
         const tag = state.tags.find(t => t.name === name);
-        return tag ? `<img src="${tag.logo}" alt="${name}" title="${name}">` : '';
+        return tag
+          ? `<img src="${tag.logo}" alt="${name}" title="${name}" aria-label="${name}">`
+          : '';
       }).join('');
 
     const projectLinks = projectLinkFields
@@ -140,6 +145,6 @@ function renderProjects() {
 }
 
 loadData();
-
-
+filtersContainer.addEventListener('change', onFilterChange);
+filtersContainer.addEventListener('click', onToggleExpand);
 
