@@ -1,0 +1,372 @@
+[
+    {
+        "title": {
+            "en": "Evaluation of the Coupling of Multi-Agent Simulation and Optimization Algorithms for Transport Simulation",
+            "fr": "Évaluation du couplage entre simulation multi-agents et algorithmes d'optimisation pour la simulation des transports"
+        },
+        "description": {
+            "en": "A six-month end-of-studies internship at the Henri Fayol Institute of the École des Mines de Saint-Étienne.\n\nSubject: Deployment and comparison of several optimization algorithms ([Bayesian Optimisation](https://botorch.org/), [RBFOpt](https://github.com/coin-or/rbfopt), [Hyperband / BO-Hyperband](https://github.com/automl/smac3), [CMA-ES](https://github.com/CMA-ES/pycma) and [SPSA](https://github.com/SimpleArt/spsa)) to accelerate the calibration of a multi-agent multimodal transport simulation.\n\nThe internship also involved a literature review of multi-agent simulation platforms applied to transportation, the challenges encountered in this field, and optimization algorithms used in the literature—including those from other fields—that could be adapted to multimodal transport.\n\nThe internship was supervised by [Ahlem Baccouche](ahlem.baccouche@ihec.ucar.tn) and [Flavien Balbo](https://www.emse.fr/~flavien.balbo/) at the Henri Fayol Institute of the École des Mines de Saint-Étienne.\n\nPeriod: March 16, 2026 to August 31, 2026.",
+            "fr": "Stage de fin d'études de 6 mois effectué à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne.\n\nSujet : Déploiement et comparaison de plusieurs algorithmes d'optimisation ([Bayesian Optimisation](https://botorch.org/), [RBFOpt](https://github.com/coin-or/rbfopt), [Hyperband / BO-Hyperband](https://github.com/automl/smac3), [CMA-ES](https://github.com/CMA-ES/pycma) et [SPSA](https://github.com/SimpleArt/spsa)) afin d'accélérer la calibration d'une simulation multi-agents de transport multimodal.\n\nLe stage a également comporté une recherche bibliographique portant sur les plateformes de simulation multi-agents appliquées au transport, les problématiques rencontrées dans ce domaine et les algorithmes d'optimisation utilisés dans la littérature, y compris dans d'autres domaines, susceptibles d'être adaptés au transport multimodal.\n\nStage effectué sous la supervision de [Ahlem Baccouche](ahlem.baccouche@ihec.ucar.tn) et [Flavien Balbo](https://www.emse.fr/~flavien.balbo/), à l'Institut Henri Fayol de l'École des Mines de Saint-Étienne.\n\nPériode : du 16 mars 2026 au 31 août 2026."
+        },
+        "image": "assets/projects/Stage_territoire.png",
+        "report": "https://drive.google.com/file/d/1voC3AIg5NgSVVwoJ_nujj8ZpZkzN27A0/view?usp=sharing",
+        "slides": "https://drive.google.com/file/d/1EiPMcCqMpvju4jUVY5rBmt2EFCxHRmdm/view?usp=sharing",
+        "tags": [
+            "Multi-agent",
+            "Optimisation",
+            "Java",
+            "Python",
+            "Territoire"
+        ],
+        "date": "2026"
+    },
+    {
+        "title": {
+            "en": "Ecotopia: Multi-Agent Simulation",
+            "fr": "Ecotopia : simulation multi-agents"
+        },
+        "description": {
+            "en": "A multi-agent simulation project developed using the [GAMA](https://gama-platform.org/) platform.\n\nThe project explores the feasibility of the utopian society described in the book [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia) by simulating the effects of implementing its main principles across France.\n\nDeveloped in a team of 11 using the Agile methodology. I was responsible for modeling transportation, simulating population mobility at both the micro and macro levels, and evaluating the viability of the resulting model.\n\nCompleted from November 2025 to February 2026 as part of the [MOSIMA](https://androide.lip6.fr/node/16) course.",
+            "fr": "Un projet de simulation multi-agents développé avec la plateforme [GAMA](https://gama-platform.org/).\n\nLe projet explore la faisabilité de la société utopique décrite dans le livre [Ecotopia](https://en.wikipedia.org/wiki/Ecotopia), en simulant les effets de la mise en œuvre de ses principaux principes à l'échelle de la France.\n\nLe projet a été réalisé en équipe de 11 personnes selon la méthodologie Agile. J'étais responsable de la modélisation des transports : j'ai simulé les déplacements de la population à l'échelle micro et macro, puis évalué la viabilité du modèle obtenu.\n\nRéalisé de novembre 2025 à février 2026 dans le cadre du cours [MOSIMA](https://androide.lip6.fr/node/16)."
+        },
+        "image": "assets/projects/ecotopia.png",
+        "link": "https://github.com/VictorFleiser/Ecotopia-Simulation",
+        "slides": "https://docs.google.com/presentation/d/14KkgTb75U-J1mozWreH30yVBAuWdcALG3xg5ZL2ZCMo/edit?usp=sharing",
+        "report": "https://drive.google.com/file/d/1D2f7RBZg7vkt90hOgQzAefEBMqd6y_kz/view?usp=sharing",
+        "tags": [
+            "Multi-agent",
+            "Gama"
+        ],
+        "date": "2025-2026"
+    },
+    {
+        "title": {
+            "en": "Multi-Agent Coordination for Exploration and Collaborative Tasks",
+            "fr": "Coordination multi-agents pour l'exploration et les tâches collaboratives"
+        },
+        "description": {
+            "en": "A multi-agent coordination project developed using the [JADE](https://jade.tilab.com/) / [DEDALE](https://dedale.gitlab.io/) framework.\n\nThe project focuses on implementing solutions for:\n- Distributed exploration and mapping of an unknown environment.\n- Coordinating multiple agents to complete collaborative tasks.\n- Detecting and resolving deadlocks efficiently.\n- Handling adversarial agents capable of blocking paths and moving objectives.\n\nCompleted from January 2025 to May 2025 as part of the [FoSyMa](https://androide.lip6.fr/node/21) course.",
+            "fr": "Un projet de coordination multi-agents développé avec les frameworks [JADE](https://jade.tilab.com/) / [DEDALE](https://dedale.gitlab.io/).\n\nLe projet porte sur la mise en œuvre de solutions permettant :\n- D'explorer et de cartographier de manière distribuée un environnement inconnu.\n- De coordonner plusieurs agents pour accomplir des tâches collaboratives.\n- De détecter et de résoudre efficacement les situations d'interblocage.\n- De gérer des agents adverses capables de bloquer des chemins et de déplacer des objectifs.\n\nRéalisé de janvier 2025 à mai 2025 dans le cadre du cours [FoSyMa](https://androide.lip6.fr/node/21)."
+        },
+        "image": "assets/projects/fosyma.png",
+        "report": "https://drive.google.com/file/d/1IBPqjPRgz6JFj6wf7lm7STzKz6tMpaLa/view?usp=sharing",
+        "slides": "https://drive.google.com/file/d/1slnuEPjrhf9iFxU6WMnDu9M_BQA3TRXy/view?usp=sharing",
+        "link": "https://github.com/VictorFleiser/Projet-Multi-Agent-Jade---Dedale-FoSyMa-",
+        "tags": [
+            "Multi-agent",
+            "Jade",
+            "Java"
+        ],
+        "date": "2025"
+    },
+    {
+        "title": {
+            "en": "Multi-Agent Satellite Observation Scheduling",
+            "fr": "Planification multi-agents des observations satellitaires"
+        },
+        "description": {
+            "en": "A multi-agent project based on a [variant of the EOSCP](https://arxiv.org/abs/2106.03548) problem.\n\nThe project involves scheduling observations across multiple satellites. Each user request specifies a set of possible observation windows, while some users are granted exclusive time slots during which they control the satellite's actions.\n\nCompleted from November 2025 to February 2026 as part of the [COCOMA](https://androide.lip6.fr/node/15) course.",
+            "fr": "Un projet multi-agents basé sur une [variante du problème EOSCP](https://arxiv.org/abs/2106.03548).\n\nLe projet consiste à planifier des observations sur plusieurs satellites. Chaque requête utilisateur définit un ensemble de fenêtres d'observation possibles, tandis que certains utilisateurs disposent de créneaux exclusifs durant lesquels ils contrôlent les actions du satellite.\n\nRéalisé de novembre 2025 à février 2026 dans le cadre du cours [COCOMA](https://androide.lip6.fr/node/15)."
+        },
+        "image": "assets/projects/Cocoma1.png",
+        "link": "https://github.com/VictorFleiser/Satellite-Coordination-Simulation/tree/main",
+        "report": "https://github.com/VictorFleiser/Satellite-Coordination-Simulation/blob/main/main.ipynb",
+        "tags": [
+            "Multi-agent",
+            "Python"
+        ],
+        "date": "2025-2026"
+    },
+    {
+        "title": {
+            "en": "Traveling Thief Problem (TTP) and Knapsack-Constrained Traveling Salesman Problem (KCTSP) Algorithms",
+            "fr": "Algorithmes pour le Traveling Thief Problem (TTP) et le Traveling Salesman Problem avec contrainte de sac à dos (KCTSP)"
+        },
+        "description": {
+            "en": "Development and comparison of algorithms for solving the [Traveling Thief Problem (TTP)](https://www.researchgate.net/publication/260249991_The_travelling_thief_problem_The_first_step_in_the_transition_from_theoretical_problems_to_realistic_problems) and the Cumulative Traveling Salesman Problem with a Knapsack Constraint (KCTSP).\n\nCompleted from November 2025 to February 2026 as part of the [MAOA](https://androide.lip6.fr/node/27) course.",
+            "fr": "Développement et comparaison d'algorithmes pour résoudre le [Traveling Thief Problem (TTP)](https://www.researchgate.net/publication/260249991_The_travelling_thief_problem_The_first_step_in_the_transition_from_theoretical_problems_to_realistic_problems) et le Cumulative Traveling Salesman Problem with a Knapsack Constraint (KCTSP).\n\nRéalisé de novembre 2025 à février 2026 dans le cadre du cours [MAOA](https://androide.lip6.fr/node/27)."
+        },
+        "image": "assets/projects/maoa.png",
+        "link": "https://github.com/VictorFleiser/MAOA-Traveling-Thief-Problem",
+        "report": "https://drive.google.com/file/d/1vv92Qzz3enwNwcqOXIMQ1xdRRXc8SJU6/view?usp=sharing",
+        "tags": [
+            "Python",
+            "Optimisation"
+        ],
+        "date": "2025-2026"
+    },
+    {
+        "title": {
+            "en": "Active Perception with Vision-Language Models (VLM)",
+            "fr": "Perception active avec des modèles vision-langage (VLM)"
+        },
+        "description": {
+            "en": "A project exploring active perception using vision-language models (VLMs) for perception and object classification tasks in robotics.\n\nConducted at the Institute of Intelligent Systems and Robotics ([ISIR](https://www.isir.upmc.fr/)).\n\nCompleted from January 2025 to May 2025 as part of the [Projet AI2D](https://androide.lip6.fr/node/718) course.\n\n[Project description](https://ai2d.hosted.lip6.fr/node/742)",
+            "fr": "Un projet explorant la perception active à l'aide de modèles vision-langage (VLM) pour des tâches de perception et de classification d'objets en robotique.\n\nProjet réalisé à l'Institut des systèmes intelligents et de robotique ([ISIR](https://www.isir.upmc.fr/)).\n\nRéalisé de janvier 2025 à mai 2025 dans le cadre du cours [Projet AI2D](https://androide.lip6.fr/node/718).\n\n[Description du projet](https://ai2d.hosted.lip6.fr/node/742)"
+        },
+        "image": "assets/projects/pand.png",
+        "link": "https://github.com/EGarrabe/Perception-active/tree/main",
+        "report": "https://drive.google.com/file/d/1w7izBW4re4tCAkqin4iD-KxjaRMasX-z/view?usp=sharing",
+        "tags": [
+            "Robotics",
+            "Ollama",
+            "Computer Vision",
+            "Python"
+        ],
+        "date": "2025"
+    },
+    {
+        "title": {
+            "en": "Multi-Agent Robot Competition",
+            "fr": "Compétition de robotique multi-agents"
+        },
+        "description": {
+            "en": "A multi-agent robotics competition project developed in Python. The objective was to build a multi-agent system controlling a team of robots competing against an opposing team to cover as much of a map as possible within a limited time.\n\nWe developed and combined two strategies: one based on behavior trees and another using genetic evolution to optimize the parameters of [Braitenberg vehicles](https://en.wikipedia.org/wiki/Braitenberg_vehicle).\n\nOur team placed 2nd out of 17 teams in the competition.\n\nCompleted from January 2024 to February 2024 as part of the [IA et Jeux (UL3IN025)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
+            "fr": "Un projet de compétition de robotique multi-agents développé en Python. L'objectif était de concevoir un système multi-agents contrôlant une équipe de robots affrontant une équipe adverse, afin de colorier la plus grande surface possible d'une carte dans un temps limité.\n\nNous avons développé et combiné deux stratégies : l'une basée sur des arbres de comportement et l'autre utilisant l'évolution génétique pour optimiser les paramètres des [véhicules de Braitenberg](https://en.wikipedia.org/wiki/Braitenberg_vehicle).\n\nNotre équipe a terminé à la 2e place sur 17 équipes.\n\nRéalisé de janvier 2024 à février 2024 dans le cadre du cours [IA et Jeux (UL3IN025)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique)."
+        },
+        "image": "assets/projects/AIRobots_tp.png",
+        "link": "https://github.com/VictorFleiser/SU-LU3IN025-robots",
+        "tags": [
+            "Python",
+            "Multi-agent",
+            "Robotics",
+            "Optimisation"
+        ],
+        "date": "2024"
+    },
+    {
+        "title": {
+            "en": "ARMageddon - Adaptive Semaphore Learning Game",
+            "fr": "ARMageddon - Jeu adaptatif d'apprentissage de l'alphabet sémaphore"
+        },
+        "description": {
+            "en": "A serious game designed to teach the Semaphore alphabet through hand gestures detected using a webcam. The gameplay is inspired by ['Alphattack](https://flashgaming.fandom.com/wiki/Alphattack?__cf_chl_rt_tk=ClMiFK9Fzi9kxeLWSK9abH_8q7p-AXkRv6PO7kilEWcU8US6haPE56PcG8q2XFd7H2yxcm6U4EVbEFLcVjYAFlMde2xjvWUitBi9hsWuHoeplQalw2MtNg7uucLNobvhbeXfcsvyRTvreM3hHkf241a5mFq4ZbwAv8QYuRMbx1ogOCUIWSPvblE), where players must defend against incoming missiles by correctly signaling letters using the Semaphore alphabet.\n\nThe main focus of the project is adapting the game to each player's abilities and progress. We used Bayesian Knowledge Tracing ([BKT](https://en.wikipedia.org/wiki/Bayesian_knowledge_tracing)) to model the player's knowledge of individual letters and dynamically adapt the gameplay. This includes adjusting the difficulty and hint speed according to the estimated knowledge of each letter, as well as determining when to introduce new letters.\n\nCompleted from November 2025 to February 2026 as part of the [AI-Adapt](https://androide.lip6.fr/node/12) course.",
+            "fr": "Un jeu sérieux conçu pour apprendre l'alphabet sémaphore grâce à des gestes de la main détectés par webcam. Le gameplay s'inspire de [Alphattack](https://flashgaming.fandom.com/wiki/Alphattack?__cf_chl_rt_tk=ClMiFK9Fzi9kxeLWSK9abH_8q7p-AXkRv6PO7kilEWcU8US6haPE56PcG8q2XFd7H2yxcm6U4EVbEFLcVjYAFlMde2xjvWUitBi9hsWuHoeplQalw2MtNg7uucLNobvhbeXfcsvyRTvreM3hHkf241a5mFq4ZbwAv8QYuRMbx1ogOCUIWSPvblE), dans lequel les joueurs doivent se défendre contre des missiles en signalant correctement les lettres à l'aide de l'alphabet sémaphore.\n\nL'objectif principal du projet est d'adapter le jeu aux capacités et à la progression de chaque joueur. Nous avons utilisé le Bayesian Knowledge Tracing ([BKT](https://en.wikipedia.org/wiki/Bayesian_knowledge_tracing)) pour modéliser les connaissances du joueur concernant chaque lettre et adapter dynamiquement le gameplay. Cela comprend l'ajustement de la difficulté et de la vitesse des indices en fonction du niveau de maîtrise estimé pour chaque lettre, ainsi que la détermination du moment opportun pour introduire de nouvelles lettres.\n\nRéalisé de novembre 2025 à février 2026 dans le cadre du cours [AI-Adapt](https://androide.lip6.fr/node/12)."
+        },
+        "image": "assets/projects/armageddon.png",
+        "slides": "https://drive.google.com/file/d/1Ya-XYGVsfZSdTBRbLnhWQv8BDVE6S4HJ/view?usp=sharing",
+        "report": "https://drive.google.com/file/d/1ZXHM6y9MtVI8kPRYN7ZHggYzrceVXm-4/view?usp=sharing",
+        "link": "https://github.com/VictorFleiser/ARMagedon",
+        "tags": [
+            "Python",
+            "Computer Vision"
+        ],
+        "date": "2025-2026"
+    },
+    {
+        "title": {
+            "en": "AI-Generated Text Detection - Chrome Extension",
+            "fr": "Détection de textes générés par IA - Extension Chrome"
+        },
+        "description": {
+            "en": "A Chrome extension that uses a locally running LLM (via [Ollama](https://ollama.com/)) to assess whether a given text is likely to have been generated by AI or written by a human, it also uses a screenshot to analyze the surrounding context.\n\nThe project explores Human-AI interaction, with a particular focus on how users interact with AI, the implementation of effective safeguards, and measuring the impact of the tool on user behavior.\n\nCompleted from November 2025 to February 2026 as part of the [HAII](https://androide.lip6.fr/node/26) course.",
+            "fr": "Une extension Chrome qui utilise un LLM exécuté localement (via [Ollama](https://ollama.com/)) pour évaluer si un texte donné a probablement été généré par une IA ou rédigé par un humain. Elle utilise également une capture d'écran pour analyser le contexte dans lequel le texte apparaît.\n\nLe projet explore l'interaction humain-IA, en s'intéressant particulièrement à la manière dont les utilisateurs interagissent avec l'IA, à la mise en place de garde-fous efficaces et à la mesure de l'impact de l'outil sur le comportement des utilisateurs.\n\nRéalisé de novembre 2025 à février 2026 dans le cadre du cours [HAII](https://androide.lip6.fr/node/26)."
+        },
+        "image": "assets/projects/haii.png",
+        "link": "https://github.com/VictorFleiser/AI-Detection-Extension",
+        "tags": [
+            "HTML/CSS/JavaScript",
+            "Ollama"
+        ],
+        "date": "2025-2026"
+    },
+    {
+        "title": {
+            "en": "Skyjo Tracker - Android App",
+            "fr": "Skyjo Tracker - Application Android"
+        },
+        "description": {
+            "en": "An Android application for tracking games of the card game [Skyjo](https://fr.wikipedia.org/wiki/Skyjo).\n\nDeveloped in Java using [Android Studio](https://developer.android.com/studio), the application includes:\n- Real-time game tracking by recording player actions.\n- Player statistics aggregated across multiple sessions.\n- Game and session saving for future reference and statistical analysis.\n\nDeveloped from July 2024 to August 2024 for personal use with friends and family.",
+            "fr": "Une application Android permettant de suivre les parties du jeu de cartes [Skyjo](https://fr.wikipedia.org/wiki/Skyjo).\n\nDéveloppée en Java avec [Android Studio](https://developer.android.com/studio), l'application propose plusieurs fonctionnalités :\n- Suivi des parties en temps réel grâce à l'enregistrement des actions des joueurs.\n- Statistiques individuelles pour chaque joueur, agrégées sur plusieurs sessions.\n- Sauvegarde des parties et des sessions pour consultation ultérieure et analyse statistique.\n\nDéveloppée de juillet 2024 à août 2024 pour une utilisation personnelle avec des amis et la famille."
+        },
+        "image": "assets/projects/skyjo.png",
+        "link": "https://github.com/VictorFleiser/SkyjoTracker_MobileApp",
+        "tags": [
+            "AndroidStudio",
+            "Java"
+        ],
+        "date": "2024"
+    },
+    {
+        "title": {
+            "en": "Reddit-Like Social Platform (React / MongoDB)",
+            "fr": "Plateforme sociale inspirée de Reddit (React / MongoDB)"
+        },
+        "description": {
+            "en": "A Reddit-like web application developed using React for the frontend and MongoDB for the backend.\n\nThe application includes several features:\n- User authentication and authorization.\n- Creation and management of posts and threaded comments.\n- Search functionality for posts and comments.\n\nA detailed video report was produced, covering the APIs and overall application architecture.\n\nCompleted from January 2024 to February 2024 as part of the [Technologie du Web (UL3IN017)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
+            "fr": "Une application web inspirée de Reddit, développée avec React pour le frontend et MongoDB pour le backend.\n\nL'application propose plusieurs fonctionnalités :\n- Authentification et gestion des autorisations des utilisateurs.\n- Création et gestion de publications et de commentaires sous forme de fils de discussion.\n- Fonctionnalités de recherche de publications et de commentaires.\n\nUne présentation vidéo détaillée a été réalisée, notamment autour des API et de l'architecture globale de l'application.\n\nRéalisé de janvier 2024 à février 2024 dans le cadre du cours [Technologie du Web (UL3IN017)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique)."
+        },
+        "image": "assets/projects/notreddit.png",
+        "link": "https://github.com/VictorFleiser/NotReddit-Website/tree/main",
+        "report": "https://drive.google.com/file/d/1moHRxSOsKDzIT0m-faTGimHL_BaLUSPW/view?usp=sharing",
+        "tags": [
+            "HTML/CSS/JavaScript",
+            "React"
+        ],
+        "date": "2024"
+    },
+    {
+        "title": {
+            "en": "Wordle - Haskell Implementation",
+            "fr": "Wordle - Implémentation en Haskell"
+        },
+        "description": {
+            "en": "An implementation of the popular game [Wordle](https://www.nytimes.com/games/wordle/index.html) in Haskell, featuring a command-line interface.\n\nCompleted in April 2024 as part of the [Programmation comparée (UL3IN032)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
+            "fr": "Une implémentation du célèbre jeu [Wordle](https://www.nytimes.com/games/wordle/index.html) en Haskell, avec une interface en ligne de commande.\n\nRéalisée en avril 2024 dans le cadre du cours [Programmation comparée (UL3IN032)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique)."
+        },
+        "image": "assets/projects/wordle.png",
+        "link": "https://github.com/VictorFleiser/Wordle-in-Haskell",
+        "tags": [
+            "Haskell"
+        ],
+        "date": "2024"
+    },
+    {
+        "title": {
+            "en": "WhaleWhisper - Whale Vocalization Analysis",
+            "fr": "WhaleWhisper - Analyse de vocalisations de baleines"
+        },
+        "description": {
+            "en": "Development of a system for processing and analyzing whale vocalizations using MATLAB, with the goal of identifying the species of the whale from its vocalizations.\n\nCompleted in 2023 as part of the [Traitement du Signal (I6-TTS)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
+            "fr": "Développement d'un système de traitement et d'analyse des vocalisations de baleines à l'aide de MATLAB, dans le but d'identifier l'espèce de la baleine à partir de ses vocalisations.\n\nRéalisé en 2023 dans le cadre du cours [Traitement du Signal (I6-TTS)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf)."
+        },
+        "image": "assets/projects/whaleWisper.png",
+        "report": "https://drive.google.com/file/d/1DPTekW7c3HORoxw6_QW-1oZOySM51Lp5/view?usp=sharing",
+        "link": "https://github.com/VictorFleiser/WhaleWhisper",
+        "tags": [
+            "Matlab"
+        ],
+        "date": "2023"
+    },
+    {
+        "title": {
+            "en": "VHDL Microprocessor Implementation",
+            "fr": "Conception et implémentation d'un microprocesseur en VHDL"
+        },
+        "description": {
+            "en": "Design and implementation of a microprocessor in VHDL, followed by its deployment on an FPGA board.\n\nCompleted in 2023 as part of the [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
+            "fr": "Conception et implémentation d'un microprocesseur en VHDL, suivies de son déploiement sur une carte FPGA.\n\nRéalisé en 2023 dans le cadre du cours [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf)."
+        },
+        "image": "assets/projects/vhdl_microprocesseur.png",
+        "report": "https://drive.google.com/file/d/1b0S1OaM95ASoyeeHSDWZgyNnttOiRKsi/view?usp=sharing",
+        "link": "https://github.com/VictorFleiser/VHDL-Processeur",
+        "tags": [
+            "VHDL",
+            "Robotics"
+        ],
+        "date": "2023"
+    },
+    {
+        "title": {
+            "en": "AI Player Competition in C for Labyrinth (Ravensburger board game)",
+            "fr": "Compétition d'IA en C pour le jeu Labyrinthe (jeu de société Ravensburger)"
+        },
+        "description": {
+            "en": "Development of an AI player for the [Labyrinth](https://boardgamegeek.com/boardgame/1219/labyrinth) board game as part of a programming project in C.\n\nMy implementation won 1st place in the tournament.\n\nCompleted in 2022 as part of the [Informatique 1 : Langage C (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
+            "fr": "Développement d'un joueur automatisé pour le jeu de société [Labyrinthe](https://boardgamegeek.com/boardgame/1219/labyrinth), dans le cadre d'un projet de programmation en C.\n\nMon implémentation a remporté la 1re place du tournoi.\n\nRéalisé en 2022 dans le cadre du cours [Informatique 1 : Langage C (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf)."
+        },
+        "image": "assets/projects/labyrinth.jpg",
+        "link": "https://github.com/VictorFleiser/Labyrinth_info_S5_2022",
+        "tags": [
+            "C"
+        ],
+        "date": "2022-2023"
+    },
+    {
+        "title": {
+            "en": "Nine Men's Morris - Assembly Implementation",
+            "fr": "Moulin - Implémentation en assembleur"
+        },
+        "description": {
+            "en": "Implementation of the [Nine Men's Morris](https://en.wikipedia.org/wiki/Nine_men%27s_morris) board game in Assembly.\n\nCompleted in 2022 as part of the [Informatique 1 : Langage Assembleur (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
+            "fr": "Implémentation du jeu de société [Moulin](https://en.wikipedia.org/wiki/Nine_men%27s_morris) en assembleur.\n\nRéalisée en 2022 dans le cadre du cours [Informatique 1 : Langage Assembleur (I5-IGE)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf)."
+        },
+        "image": "assets/projects/9_men_morris.png",
+        "link": "https://github.com/VictorFleiser/Moulin",
+        "tags": [
+            "Assembly"
+        ],
+        "date": "2022"
+    },
+    {
+        "title": {
+            "en": "VHDL Calculator Implementation",
+            "fr": "Conception et implémentation d'une calculatrice en VHDL"
+        },
+        "description": {
+            "en": "Design and implementation of a calculator in VHDL, followed by its deployment on an FPGA board.\n\nCompleted in 2022 as part of the [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e3.pdf) course.",
+            "fr": "Conception et implémentation d'une calculatrice en VHDL, suivies de son déploiement sur une carte FPGA.\n\nRéalisé en 2022 dans le cadre du cours [VHDL (I6-EPV)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf)."
+        },
+        "image": "assets/projects/calculator.png",
+        "link": "https://github.com/VictorFleiser/CalculatriceVHDL",
+        "tags": [
+            "VHDL",
+            "Robotics"
+        ],
+        "date": "2022"
+    },
+    {
+        "title": {
+            "en": "Eaubonne-Roumanie Association Website",
+            "fr": "Site web de l'association Eaubonne-Roumanie"
+        },
+        "description": {
+            "en": "Internship project involving the development of a website for the Eaubonne-Roumanie association.\n\nI independently learned HTML, CSS and JavaScript to build and maintain a website presenting the association's activities and events.\n\nCompleted from June 2021 to August 2021.",
+            "fr": "Stage consistant à développer un site web pour l'association Eaubonne-Roumanie.\n\nJ'ai appris en autonomie le HTML, le CSS et le JavaScript afin de créer et de maintenir un site présentant les activités et les événements de l'association.\n\nRéalisé de juin 2021 à août 2021."
+        },
+        "image": "assets/projects/eaubonne_roumanie_website.png",
+        "link": "https://github.com/VictorFleiser/eaubonne-roumanie.github.io",
+        "tags": [
+            "HTML/CSS/JavaScript"
+        ],
+        "date": "2021"
+    },
+    {
+        "title": {
+            "en": "Nonogram Puzzle Solver",
+            "fr": "Solveur de grilles de Nonogrammes"
+        },
+        "description": {
+            "en": "Development of a solver for [Nonograms](https://en.wikipedia.org/wiki/Nonogram), a type of logic puzzle.\n\nCompleted in 2024 as part of the [Algorithmique II (UL3IN003)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique) course.",
+            "fr": "Développement d'un solveur de Nonogrammes, un type de jeu de logique.\n\nRéalisé en 2024 dans le cadre du cours [Algorithmique II (UL3IN003)](https://sciences.sorbonne-universite.fr/formation-sciences/offre-de-formation/licences/l2-l3/informatique)."
+        },
+        "image": "assets/projects/Nonograms.png",
+        "report": "https://drive.google.com/drive/folders/1JsOgfnQ1g6QmqgtixMG3l4FQODSrCWrZ?usp=sharing",
+        "tags": [
+            "Python"
+        ],
+        "date": "2024"
+    },
+    {
+        "title": {
+            "en": "Robot Localization Using ArUco Markers",
+            "fr": "Localisation d'un robot à l'aide de marqueurs ArUco"
+        },
+        "description": {
+            "en": "Participation in the Robotech association at Polytech Sorbonne to prepare for the French Robotics Cup.\n\nI was responsible for the robot's perception system, using ArUco markers and OpenCV to estimate its position.\n\nCompleted in 2022 as part of the [Robotech](https://www.polytech.sorbonne-universite.fr/vie-associative/robotech) association.",
+            "fr": "Participation aux activités de l'association Robotech de Polytech Sorbonne en vue de préparer la Coupe de France de robotique.\n\nJ'étais responsable du système de perception du robot et utilisais des marqueurs ArUco ainsi qu'OpenCV pour estimer sa position.\n\nRéalisé en 2022 dans le cadre de l'association [Robotech](https://www.polytech.sorbonne-universite.fr/vie-associative/robotech)."
+        },
+        "image": "assets/projects/arucoimage.jpg",
+        "tags": [
+            "Python",
+            "Computer Vision"
+        ],
+        "date": "2022"
+    },
+    {
+        "title": {
+            "en": "Line-Following Robot",
+            "fr": "Robot suiveur de ligne"
+        },
+        "description": {
+            "en": "Development of a line-following robot using LEDs and photoresistors for line detection. The robot is controlled by a microcontroller programmed in C.\n\nCompleted in 2023 as part of the [Projet Court (I5-EPC)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf) course.",
+            "fr": "Développement d'un robot suiveur de ligne utilisant des LED et des photorésistances pour détecter le tracé. Le robot est contrôlé par un microcontrôleur programmé en C.\n\nRéalisé en 2023 dans le cadre du cours [Projet Court (I5-EPC)](https://www.polytech.sorbonne-universite.fr/sites/default/files/2019-08/Maquette_EI-SE_2019-2020_ann%C3%A9e2.pdf)."
+        },
+        "image": "assets/projects/line_following_robot.png",
+        "tags": [
+            "Robotics",
+            "C"
+        ],
+        "date": "2023"
+    }
+]
